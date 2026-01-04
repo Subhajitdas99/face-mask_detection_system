@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Dataset (do not upload large data)
+dataset/train/
+dataset/val/
+
+# OS files
+.DS_Store
+Thumbs.db
